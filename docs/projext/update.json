@@ -1,5 +1,9 @@
 {
   "app_status": true,
   "app_server_status": true,
-  "app_testers": []
+  "app_testers": [],
+  "game_version": "21.0",
+  "full_list_url": "",
+  "lite_list_url": "",
+  "samp_list_url": ""
 }
