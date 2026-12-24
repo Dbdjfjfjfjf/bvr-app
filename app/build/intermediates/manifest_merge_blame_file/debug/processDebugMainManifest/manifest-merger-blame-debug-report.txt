@@ -1,0 +1,688 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ro.alynsampmobile.launcher"
+4    android:versionCode="1700"
+5    android:versionName="21.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission
+11-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:4:5-7:40
+12        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+12-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:5:9-65
+13        android:maxSdkVersion="32" />
+13-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:6:9-35
+14    <uses-permission
+14-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:8:5-10:38
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:9:9-64
+16        android:maxSdkVersion="32" />
+16-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:10:9-35
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:11:5-68
+17-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:11:22-65
+18    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+18-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:12:5-76
+18-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:12:22-73
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:13:5-67
+19-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:13:22-64
+20    <uses-permission android:name="android.permission.VIBRATE" />
+20-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:14:5-66
+20-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:14:22-63
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:15:5-79
+21-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:15:22-76
+22    <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+22-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:16:5-73
+22-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:16:22-70
+23    <uses-permission android:name="android.permission.BLUETOOTH" />
+23-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:17:5-68
+23-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:17:22-65
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+24-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:18:5-77
+24-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:18:22-74
+25    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+25-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:19:5-81
+25-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:19:22-78
+26    <uses-permission android:name="android.permission.ACCESS_ALL_DOWNLOADS" />
+26-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:20:5-79
+26-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:20:22-76
+27    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+27-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:21:5-71
+27-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:21:22-68
+28    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+28-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:23:5-79
+28-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:23:22-76
+29    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+29-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:24:5-88
+29-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:24:22-85
+30    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+30-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:25:5-82
+30-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:25:22-79
+31    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+31-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:26:5-77
+31-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:26:22-74
+32    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+32-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:27:5-82
+32-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:27:22-79
+33    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+33-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:28:5-110
+33-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:28:22-107
+34
+35    <permission
+35-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:30:5-32:44
+36        android:name="ro.alynsampmobile.launcher.MY_PERMISSION"
+36-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:31:9-64
+37        android:protectionLevel="normal" />
+37-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:32:9-41
+38
+39    <uses-feature android:glEsVersion="0x00020000" />
+39-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:34:5-54
+39-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:34:19-51
+40    <uses-feature
+40-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:35:5-37:36
+41        android:name="android.hardware.touchscreen"
+41-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:36:9-52
+42        android:required="false" />
+42-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:37:9-33
+43    <uses-feature
+43-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:38:5-40:36
+44        android:name="android.hardware.bluetooth"
+44-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:39:9-50
+45        android:required="false" />
+45-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:40:9-33
+46    <uses-feature
+46-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:41:5-43:36
+47        android:name="android.hardware.microphone"
+47-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:42:9-51
+48        android:required="false" />
+48-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:43:9-33
+49
+50    <queries>
+50-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:7:5-14:15
+51        <intent>
+51-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:8:9-10:18
+52            <action android:name="com.applovin.am.intent.action.APPHUB_SERVICE" />
+52-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:9:13-83
+52-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:9:21-80
+53        </intent>
+54        <intent>
+54-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:11:9-13:18
+55            <action android:name="android.support.customtabs.action.CustomTabsService" />
+55-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:12:13-90
+55-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:12:21-87
+56        </intent>
+57    </queries>
+58
+59    <uses-permission android:name="com.applovin.array.apphub.permission.BIND_APPHUB_SERVICE" />
+59-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:19:5-96
+59-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:19:22-93
+60
+61    <permission
+61-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+62        android:name="ro.alynsampmobile.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+62-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+63        android:protectionLevel="signature" />
+63-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+64
+65    <uses-permission android:name="ro.alynsampmobile.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+65-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+65-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+66
+67    <application
+67-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:45:5-106:19
+68        android:allowBackup="true"
+68-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:46:9-35
+69        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+69-->[androidx.core:core:1.13.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d6eb55fe4ac099363e16883176654059/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+70        android:debuggable="true"
+71        android:extractNativeLibs="false"
+72        android:icon="@mipmap/ic_launcher"
+72-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:47:9-43
+73        android:label="@string/app_name"
+73-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:48:9-41
+74        android:roundIcon="@mipmap/ic_launcher"
+74-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:49:9-48
+75        android:supportsRtl="true"
+75-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:50:9-35
+76        android:theme="@style/Theme.Launcher" >
+76-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:51:9-46
+77        <provider
+78            android:name="androidx.core.content.FileProvider"
+78-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:54:13-62
+79            android:authorities="ro.alynsampmobile.launcher.provider"
+79-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:55:13-60
+80            android:exported="false"
+80-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:56:13-37
+81            android:grantUriPermissions="true" >
+81-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:57:13-47
+82            <meta-data
+82-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:59:13-61:54
+83                android:name="android.support.FILE_PROVIDER_PATHS"
+83-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:60:17-67
+84                android:resource="@xml/file_paths" />
+84-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:61:17-51
+85        </provider>
+86
+87        <service
+87-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:65:9-70:44
+88            android:name="ro.alynsampmobile.launcher.UpdateService"
+88-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:66:13-68
+89            android:enabled="true"
+89-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:67:13-35
+90            android:exported="true"
+90-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:68:13-36
+91            android:permission="ro.alynsampmobile.launcher.MY_PERMISSION"
+91-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:69:13-74
+92            android:stopWithTask="false" />
+92-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:70:13-41
+93
+94        <activity
+94-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:72:9-75:55
+95            android:name="ro.alynsampmobile.launcher.MainActivity"
+95-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:73:13-67
+96            android:screenOrientation="landscape"
+96-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:74:13-50
+97            android:windowSoftInputMode="adjustPan" />
+97-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:75:13-52
+98        <activity
+98-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:77:9-79:53
+99            android:name="ro.alynsampmobile.launcher.UpdateActivity"
+99-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:78:13-69
+100            android:screenOrientation="landscape" />
+100-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:79:13-50
+101        <activity
+101-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:81:9-91:20
+102            android:name="ro.alynsampmobile.launcher.SplashActivity"
+102-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:82:13-69
+103            android:exported="true"
+103-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:83:13-36
+104            android:screenOrientation="landscape" >
+104-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:84:13-50
+105            <intent-filter>
+105-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:86:13-89:29
+106                <action android:name="android.intent.action.MAIN" />
+106-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:87:17-69
+106-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:87:25-66
+107
+108                <category android:name="android.intent.category.LAUNCHER" />
+108-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:88:17-77
+108-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:88:27-74
+109            </intent-filter>
+110        </activity>
+111        <activity
+111-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:93:9-100:55
+112            android:name="ro.alynsampmobile.game.SAMP"
+112-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:94:13-55
+113            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode"
+113-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:95:13-90
+114            android:exported="true"
+114-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:96:13-36
+115            android:launchMode="singleTask"
+115-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:97:13-44
+116            android:screenOrientation="landscape"
+116-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:98:13-50
+117            android:theme="@style/Theme.SAMP"
+117-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:99:13-46
+118            android:windowSoftInputMode="adjustPan" />
+118-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:100:13-52
+119
+120        <meta-data
+120-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:102:9-104:53
+121            android:name="applovin.sdk.key"
+121-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:103:13-44
+122            android:value="YOUR_APPLOVIN_SDK_KEY" />
+122-->/workspaces/bvr-app/app/src/main/AndroidManifest.xml:104:13-50
+123
+124        <activity
+124-->[pub.devrel:easypermissions:3.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8961d0e22de2e57cdf187679584041fd/transformed/easypermissions-3.0.0/AndroidManifest.xml:12:9-16:66
+125            android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
+125-->[pub.devrel:easypermissions:3.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8961d0e22de2e57cdf187679584041fd/transformed/easypermissions-3.0.0/AndroidManifest.xml:13:13-86
+126            android:exported="false"
+126-->[pub.devrel:easypermissions:3.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8961d0e22de2e57cdf187679584041fd/transformed/easypermissions-3.0.0/AndroidManifest.xml:14:13-37
+127            android:label=""
+127-->[pub.devrel:easypermissions:3.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8961d0e22de2e57cdf187679584041fd/transformed/easypermissions-3.0.0/AndroidManifest.xml:15:13-29
+128            android:theme="@style/EasyPermissions.Transparent" />
+128-->[pub.devrel:easypermissions:3.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8961d0e22de2e57cdf187679584041fd/transformed/easypermissions-3.0.0/AndroidManifest.xml:16:13-63
+129
+130        <service
+130-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:29:9-35:19
+131            android:name="com.google.firebase.components.ComponentDiscoveryService"
+131-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:30:13-84
+132            android:directBootAware="true"
+132-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+133            android:exported="false" >
+133-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:31:13-37
+134            <meta-data
+134-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:32:13-34:85
+135                android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar"
+135-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:33:17-122
+136                android:value="com.google.firebase.components.ComponentRegistrar" />
+136-->[com.google.firebase:firebase-crashlytics-ndk:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9d934ed367969af0554117b414a67d1e/transformed/firebase-crashlytics-ndk-19.4.0/AndroidManifest.xml:34:17-82
+137            <meta-data
+137-->[com.google.android.gms:play-services-measurement-api:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d03bf6c808f1d49607dc431adddccd48/transformed/play-services-measurement-api-22.2.0/AndroidManifest.xml:33:13-35:85
+138                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+138-->[com.google.android.gms:play-services-measurement-api:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d03bf6c808f1d49607dc431adddccd48/transformed/play-services-measurement-api-22.2.0/AndroidManifest.xml:34:17-139
+139                android:value="com.google.firebase.components.ComponentRegistrar" />
+139-->[com.google.android.gms:play-services-measurement-api:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/d03bf6c808f1d49607dc431adddccd48/transformed/play-services-measurement-api-22.2.0/AndroidManifest.xml:35:17-82
+140            <meta-data
+140-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:15:13-17:85
+141                android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+141-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:16:17-126
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:17:17-82
+143            <meta-data
+143-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:18:13-20:85
+144                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+144-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:19:17-115
+145                android:value="com.google.firebase.components.ComponentRegistrar" />
+145-->[com.google.firebase:firebase-crashlytics:19.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/7454823758c31b64488568cdf7e53bd5/transformed/firebase-crashlytics-19.4.0/AndroidManifest.xml:20:17-82
+146            <meta-data
+146-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:29:13-31:85
+147                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+147-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:30:17-117
+148                android:value="com.google.firebase.components.ComponentRegistrar" />
+148-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:31:17-82
+149            <meta-data
+149-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:15:13-17:85
+150                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+150-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:16:17-130
+151                android:value="com.google.firebase.components.ComponentRegistrar" />
+151-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:17:17-82
+152            <meta-data
+152-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:18:13-20:85
+153                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+153-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:19:17-127
+154                android:value="com.google.firebase.components.ComponentRegistrar" />
+154-->[com.google.firebase:firebase-installations:18.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/1ed1ee9dad426aad3adf68c886c2868f/transformed/firebase-installations-18.0.0/AndroidManifest.xml:20:17-82
+155            <meta-data
+155-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8aba45d4b51a46831ec4378cf52bf82f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+156                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+156-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8aba45d4b51a46831ec4378cf52bf82f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+157                android:value="com.google.firebase.components.ComponentRegistrar" />
+157-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8aba45d4b51a46831ec4378cf52bf82f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+158            <meta-data
+158-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+159                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+159-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+160                android:value="com.google.firebase.components.ComponentRegistrar" />
+160-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+161            <meta-data
+161-->[com.google.firebase:firebase-datatransport:19.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/ffe8c296d1eed4b7015271be980a6b5b/transformed/firebase-datatransport-19.0.0/AndroidManifest.xml:25:13-27:85
+162                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+162-->[com.google.firebase:firebase-datatransport:19.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/ffe8c296d1eed4b7015271be980a6b5b/transformed/firebase-datatransport-19.0.0/AndroidManifest.xml:26:17-115
+163                android:value="com.google.firebase.components.ComponentRegistrar" />
+163-->[com.google.firebase:firebase-datatransport:19.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/ffe8c296d1eed4b7015271be980a6b5b/transformed/firebase-datatransport-19.0.0/AndroidManifest.xml:27:17-82
+164        </service>
+165
+166        <receiver
+166-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:29:9-33:20
+167            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+167-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:30:13-85
+168            android:enabled="true"
+168-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:31:13-35
+169            android:exported="false" >
+169-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:32:13-37
+170        </receiver>
+171
+172        <service
+172-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:35:9-38:40
+173            android:name="com.google.android.gms.measurement.AppMeasurementService"
+173-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:36:13-84
+174            android:enabled="true"
+174-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:37:13-35
+175            android:exported="false" />
+175-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:38:13-37
+176        <service
+176-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:39:9-43:72
+177            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+177-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:40:13-87
+178            android:enabled="true"
+178-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:41:13-35
+179            android:exported="false"
+179-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:42:13-37
+180            android:permission="android.permission.BIND_JOB_SERVICE" />
+180-->[com.google.android.gms:play-services-measurement:22.2.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/384e4049b1e48779608d372512cf44a3/transformed/play-services-measurement-22.2.0/AndroidManifest.xml:43:13-69
+181        <service
+181-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:22:9-25:40
+182            android:name="com.google.firebase.sessions.SessionLifecycleService"
+182-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:23:13-80
+183            android:enabled="true"
+183-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:24:13-35
+184            android:exported="false" />
+184-->[com.google.firebase:firebase-sessions:2.0.8] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/83a11ae279ee4ca1ac47f7ed37b0bf25/transformed/firebase-sessions-2.0.8/AndroidManifest.xml:25:13-37
+185
+186        <provider
+186-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+187            android:name="com.google.firebase.provider.FirebaseInitProvider"
+187-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+188            android:authorities="ro.alynsampmobile.launcher.firebaseinitprovider"
+188-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+189            android:directBootAware="true"
+189-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+190            android:exported="false"
+190-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+191            android:initOrder="100" />
+191-->[com.google.firebase:firebase-common:21.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/335c0df1a33e1c2e953efd60a8cd2e68/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+192        <provider
+192-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:25:9-29:39
+193            android:name="com.applovin.sdk.AppLovinInitProvider"
+193-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:26:13-65
+194            android:authorities="ro.alynsampmobile.launcher.applovininitprovider"
+194-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:27:13-72
+195            android:exported="false"
+195-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:28:13-37
+196            android:initOrder="101" /> <!-- Init order is 101 so we're before Firebase/Google which uses 100 -->
+196-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:29:13-36
+197        <activity
+197-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:31:9-38:74
+198            android:name="com.applovin.adview.AppLovinFullscreenActivity"
+198-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:32:13-74
+199            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+199-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:33:13-139
+200            android:exported="false"
+200-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:34:13-37
+201            android:hardwareAccelerated="true"
+201-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:35:13-47
+202            android:launchMode="singleTop"
+202-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:36:13-43
+203            android:screenOrientation="behind"
+203-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:37:13-47
+204            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+204-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:38:13-71
+205        <activity
+205-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:39:9-41:142
+206            android:name="com.applovin.sdk.AppLovinWebViewActivity"
+206-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:40:13-68
+207            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" /> <!-- Hybrid Ad Activities -->
+207-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:41:13-139
+208        <activity
+208-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:44:9-47:74
+209            android:name="com.applovin.mediation.hybridAds.MaxHybridMRecAdActivity"
+209-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:45:13-84
+210            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+210-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:46:13-139
+211            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+211-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:47:13-71
+212        <activity
+212-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:48:9-51:74
+213            android:name="com.applovin.mediation.hybridAds.MaxHybridNativeAdActivity"
+213-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:49:13-86
+214            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+214-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:50:13-139
+215            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" /> <!-- Mediation Debugger Activities -->
+215-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:51:13-71
+216        <activity
+216-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:54:9-57:87
+217            android:name="com.applovin.mediation.MaxDebuggerActivity"
+217-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:55:13-70
+218            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+218-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:56:13-139
+219            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+219-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:57:13-84
+220        <activity
+220-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:58:9-61:87
+221            android:name="com.applovin.mediation.MaxDebuggerDetailActivity"
+221-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:59:13-76
+222            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+222-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:60:13-139
+223            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+223-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:61:13-84
+224        <activity
+224-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:62:9-65:87
+225            android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity"
+225-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:63:13-77
+226            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+226-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:64:13-139
+227            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+227-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:65:13-84
+228        <activity
+228-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:66:9-69:87
+229            android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity"
+229-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:67:13-81
+230            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+230-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:68:13-139
+231            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+231-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:69:13-84
+232        <activity
+232-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:70:9-73:87
+233            android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity"
+233-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:71:13-90
+234            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+234-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:72:13-139
+235            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+235-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:73:13-84
+236        <activity
+236-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:74:9-77:87
+237            android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity"
+237-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:75:13-82
+238            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+238-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:76:13-139
+239            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+239-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:77:13-84
+240        <activity
+240-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:78:9-81:87
+241            android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity"
+241-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:79:13-85
+242            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+242-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:80:13-139
+243            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+243-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:81:13-84
+244        <activity
+244-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:82:9-85:87
+245            android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity"
+245-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:83:13-92
+246            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+246-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:84:13-139
+247            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+247-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:85:13-84
+248        <activity
+248-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:86:9-89:87
+249            android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity"
+249-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:87:13-81
+250            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+250-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:88:13-139
+251            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+251-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:89:13-84
+252        <activity
+252-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:90:9-93:87
+253            android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity"
+253-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:91:13-79
+254            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+254-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:92:13-139
+255            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+255-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:93:13-84
+256        <activity
+256-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:94:9-97:87
+257            android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity"
+257-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:95:13-85
+258            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+258-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:96:13-139
+259            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+259-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:97:13-84
+260        <activity
+260-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:98:9-101:87
+261            android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity"
+261-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:99:13-85
+262            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+262-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:100:13-139
+263            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+263-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:101:13-84
+264        <activity
+264-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:102:9-105:87
+265            android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity"
+265-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:103:13-81
+266            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+266-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:104:13-139
+267            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+267-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:105:13-84
+268        <activity
+268-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:106:9-109:87
+269            android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity"
+269-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:107:13-87
+270            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+270-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:108:13-139
+271            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme" />
+271-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:109:13-84
+272        <activity
+272-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:110:9-113:91
+273            android:name="com.applovin.creative.MaxCreativeDebuggerActivity"
+273-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:111:13-77
+274            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+274-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:112:13-139
+275            android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme" />
+275-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:113:13-88
+276        <activity
+276-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:114:9-117:91
+277            android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity"
+277-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:115:13-88
+278            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+278-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:116:13-139
+279            android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme" /> <!-- Services -->
+279-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:117:13-88
+280        <service
+280-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:120:9-123:44
+281            android:name="com.applovin.impl.adview.activity.FullscreenAdService"
+281-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:121:13-81
+282            android:exported="false"
+282-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:122:13-37
+283            android:stopWithTask="false" />
+283-->[com.applovin:applovin-sdk:13.1.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/be3c70ba5e59a04415875f4caaefffa9/transformed/applovin-sdk-13.1.0/AndroidManifest.xml:123:13-41
+284
+285        <activity
+285-->[com.google.android.gms:play-services-base:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/aaecc09a2db693c5b7eb21719dc53a91/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+286            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+286-->[com.google.android.gms:play-services-base:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/aaecc09a2db693c5b7eb21719dc53a91/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+287            android:exported="false"
+287-->[com.google.android.gms:play-services-base:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/aaecc09a2db693c5b7eb21719dc53a91/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+288            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+288-->[com.google.android.gms:play-services-base:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/aaecc09a2db693c5b7eb21719dc53a91/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+289
+290        <uses-library
+290-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/b5a3935523159897e7ad17c5f17500e0/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+291            android:name="android.ext.adservices"
+291-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/b5a3935523159897e7ad17c5f17500e0/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+292            android:required="false" />
+292-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/b5a3935523159897e7ad17c5f17500e0/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+293
+294        <provider
+294-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+295            android:name="androidx.startup.InitializationProvider"
+295-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+296            android:authorities="ro.alynsampmobile.launcher.androidx-startup"
+296-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+297            android:exported="false" >
+297-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+298            <meta-data
+298-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+299                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+299-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+300                android:value="androidx.startup" />
+300-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/472d3eedc3fab70a3ff66ef0ca0b40c0/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+301            <meta-data
+301-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/c93d72a4d3514789bbcb08634b84226f/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+302                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+302-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/c93d72a4d3514789bbcb08634b84226f/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+303                android:value="androidx.startup" />
+303-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/c93d72a4d3514789bbcb08634b84226f/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+304            <meta-data
+304-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+305                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+305-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+306                android:value="androidx.startup" />
+306-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+307        </provider>
+308
+309        <uses-library
+309-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+310            android:name="androidx.window.extensions"
+310-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+311            android:required="false" />
+311-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+312        <uses-library
+312-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+313            android:name="androidx.window.sidecar"
+313-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+314            android:required="false" />
+314-->[androidx.window:window:1.0.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/61fd639bf6d453d93f24fcfc3509397d/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+315
+316        <meta-data
+316-->[com.google.android.gms:play-services-basement:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/f847df97f1f644e1f76ef936d89650d5/transformed/play-services-basement-18.5.0/AndroidManifest.xml:21:9-23:69
+317            android:name="com.google.android.gms.version"
+317-->[com.google.android.gms:play-services-basement:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/f847df97f1f644e1f76ef936d89650d5/transformed/play-services-basement-18.5.0/AndroidManifest.xml:22:13-58
+318            android:value="@integer/google_play_services_version" />
+318-->[com.google.android.gms:play-services-basement:18.5.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/f847df97f1f644e1f76ef936d89650d5/transformed/play-services-basement-18.5.0/AndroidManifest.xml:23:13-66
+319
+320        <receiver
+320-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+321            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+321-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+322            android:directBootAware="false"
+322-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+323            android:enabled="true"
+323-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+324            android:exported="true"
+324-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+325            android:permission="android.permission.DUMP" >
+325-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+326            <intent-filter>
+326-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+327                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+327-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+327-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+328            </intent-filter>
+329            <intent-filter>
+329-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+330                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+330-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+330-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+331            </intent-filter>
+332            <intent-filter>
+332-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+333                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+333-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+333-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+334            </intent-filter>
+335            <intent-filter>
+335-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+336                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+336-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+336-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/9da719bf44e47e43ad2456b83dd7fb0e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+337            </intent-filter>
+338        </receiver>
+339
+340        <service
+340-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:26:9-32:19
+341            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+341-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:27:13-103
+342            android:exported="false" >
+342-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:28:13-37
+343            <meta-data
+343-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:29:13-31:39
+344                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+344-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:30:17-94
+345                android:value="cct" />
+345-->[com.google.android.datatransport:transport-backend-cct:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/25cded6dd9b8b1a01df40c4a768d1e99/transformed/transport-backend-cct-3.3.0/AndroidManifest.xml:31:17-36
+346        </service>
+347        <service
+347-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:24:9-28:19
+348            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+348-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:25:13-117
+349            android:exported="false"
+349-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:26:13-37
+350            android:permission="android.permission.BIND_JOB_SERVICE" >
+350-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:27:13-69
+351        </service>
+352
+353        <receiver
+353-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:30:9-32:40
+354            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+354-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:31:13-132
+355            android:exported="false" />
+355-->[com.google.android.datatransport:transport-runtime:3.3.0] /home/codespace/.gradle/caches/8.13-milestone-3/transforms/8f8a3608719fed19cd76f03f36d23e16/transformed/transport-runtime-3.3.0/AndroidManifest.xml:32:13-37
+356    </application>
+357
+358</manifest>

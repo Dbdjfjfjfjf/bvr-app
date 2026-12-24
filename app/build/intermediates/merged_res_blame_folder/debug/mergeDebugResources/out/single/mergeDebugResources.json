@@ -1,0 +1,786 @@
+[
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_dialog_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_dialog_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_remove.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_remove.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_switch_off_disable.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_switch_off_disable.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_scroll.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/scroll.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_rate_us.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_rate_us.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_scoreboard_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_scoreboard_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_people.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_people.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_roboto_thin.ttf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/roboto_thin.ttf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_social_instagram.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_social_instagram.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_settings.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_security.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_security.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_scoreboard_row_selected.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_scoreboard_row_selected.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_row.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_row.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_settings_button.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_settings_button.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_server_add.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_add.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_panel_shell.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_panel_shell.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_roboto.ttf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/roboto.ttf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_website.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_website.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_test.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/test.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_left.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_left.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_bg.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_bg.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_button_home.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/button_home.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_museo_sans_cyrl_700.otf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/museo_sans_cyrl_700.otf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_museo_sans_cyrl_900.otf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/museo_sans_cyrl_900.otf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_track.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_track.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_flag_id.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_flag_id.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_info.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_servers.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_servers.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_two_star.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/two_star.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_update.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_update.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_discord.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/discord.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_faq_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_faq_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_social_whatsapp.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_social_whatsapp.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_wanted.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_wanted.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_bottom_shadow_gradient.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_bottom_shadow_gradient.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_arrow_back.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/arrow_back.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_black.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_black.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_home_selected_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/home_selected_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_globe.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_globe.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_slash.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_slash.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_settings_row.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_settings_row.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_card_border.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/card_border.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_launcher_bg.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/launcher_bg.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_chat.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_chat.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_server_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_recycler_detail.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/recycler_detail.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_scale.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_scale.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_top_bottom.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_top_bottom.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_github.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_github.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_samp_logo.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/samp_logo.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_navbg.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_navbg.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_panel_handle.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_panel_handle.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_setting_version.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_setting_version.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_username_box.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_username_box.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_settings_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/settings_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_locked.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_locked.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_preview_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_preview_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/xml_backup_rules.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_border_radius_bottom_bar.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/border_radius_bottom_bar.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_panel_close.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_panel_close.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_user_profile.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_user_profile.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_top.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_top.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_montserrat.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/montserrat.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_panel_dock.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_panel_dock.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_key_green.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_key_green.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_chat_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_chat_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_scoreboard_pill.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_scoreboard_pill.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_play_glass.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_play_glass.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_dialog.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_dialog.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_blue_10.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_blue_10.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_keyboard.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_keyboard.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_thumb.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_thumb.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_button.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_button.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_chip.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_chip.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_favorite.jpg.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/favorite.jpg"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_p1.jpg.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/p1.jpg"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_play.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_fragment_settings_page.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_settings_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_segment_button_normal.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_segment_button_normal.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_gotham.ttf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/gotham.ttf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_chat_border.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/chat_border.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_switch_on_disable.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_switch_on_disable.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_launcher_background.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_home_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/home_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_serverpicker_item.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_serverpicker_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/navigation_nav_graph.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_roboto_medium.ttf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/roboto_medium.ttf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_p2.jpg.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/p2.jpg"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_scoreboard.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_scoreboard.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_server_info.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_info.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_editobject.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_editobject.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_dark.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_dark.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_roboto_black.ttf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/roboto_black.ttf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_scoreboard_card.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_scoreboard_card.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_rot.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_rot.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_splash.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_unlocked.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_unlocked.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_left_right.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_left_right.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_offline.jpg.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/offline.jpg"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_voice.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_voice.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_segment_button_selected.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_segment_button_selected.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_switch_on.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_switch_on.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_panel.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_panel.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_fragment_support_page.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_support_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_delete.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_key_cyan.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_key_cyan.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_button_settings.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/button_settings.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_button_topup.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_button_topup.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_one_star.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/one_star.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_darrow.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_darrow.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/xml_data_extraction_rules.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_push_pull.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_push_pull.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_p3.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/p3.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_fragment_information_page.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_information_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_editobj_right.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/editobj_right.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_send.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_button_play.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/button_play.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_partners.jpg.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/partners.jpg"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_play_selected_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/play_selected_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_white_1000.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_white_1000.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/navigation_servers_nav.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/navigation/servers_nav.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_layout_files_selection.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_files_selection.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_arrow_up.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_arrow_up.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_server_pill.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_server_pill.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_play_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/play_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_cyan_pill.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_cyan_pill.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_search_24px.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/search_24px.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_key_amber.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_key_amber.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_three_star.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/three_star.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_support_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/support_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_button_play.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_button_play.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_search_bkg.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/search_bkg.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_loadingscreen.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_loadingscreen.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_social_tiktok.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_social_tiktok.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_add.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_discord.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_discord.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_main.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_museo_sans_cyrl_500.otf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/museo_sans_cyrl_500.otf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_card.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_card.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_darkgrey_6.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_darkgrey_6.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_restore.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_restore.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_cyan_border_card.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_cyan_border_card.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_museo_sans_cyrl_300.otf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/museo_sans_cyrl_300.otf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/animator_key_press.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/animator/key_press.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_close.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_support_selected_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/support_selected_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_shopping_cart.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_shopping_cart.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_fragment_servers_page.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_servers_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_key.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_key.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_museo_sans_cyrl_100.otf.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/museo_sans_cyrl_100.otf"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_refresh.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_changelogs.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_changelogs.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_voice_bg.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/voice_bg.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_voice.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_voice.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_key_red.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_key_red.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_settings_selected_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/settings_selected_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_four_star.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/four_star.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_nav_bg.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/nav_bg.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_panel_apps.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_panel_apps.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_circle_background.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_switch_off.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_switch_off.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_copyright.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_copyright.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_security_icon.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/security_icon.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/layout_activity_game_buttonpanel.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_buttonpanel.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_arrow_down.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_arrow_down.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_progress_cyan.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_progress_cyan.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_social_button.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_social_button.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_input_box.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/input_box.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/font_montserrat_bold.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/font/montserrat_bold.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_star.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_ic_panel_chevron.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/ic_panel_chevron.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_while_stroke_1000.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_while_stroke_1000.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_samp_border.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/samp_border.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_agussamp_logo.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/agussamp_logo.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_bg_glass_pill.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/bg_glass_pill.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_five_star.png.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/five_star.png"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_round_back_whiite10_20.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/round_back_whiite10_20.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/xml_file_paths.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/xml/file_paths.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-debug-61:/drawable_card_background.xml.flat",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/drawable/card_background.xml"
+    }
+]

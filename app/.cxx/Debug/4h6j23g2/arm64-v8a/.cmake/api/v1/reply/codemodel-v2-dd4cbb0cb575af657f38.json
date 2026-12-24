@@ -1,0 +1,419 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						14
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						13
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-Alyn_SAMPMOBILE-Debug-a1350dbda1b42b17918f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Alyn_SAMPMOBILE",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Memory",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Memory-Debug-abc05a4660a3f43391a1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "Alyn_SAMPMOBILE/Memory"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps",
+					"childIndexes" : 
+					[
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps-Debug-2c5bd8f09b184fec7454.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "Alyn_SAMPMOBILE/Deps"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/spdlog",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.spdlog-Debug-ab0390015ac4d5e520e5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 3,
+					"source" : "Alyn_SAMPMOBILE/Deps/spdlog",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Imgui",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Imgui-Debug-dac9109cef835f168532.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 4,
+					"source" : "Alyn_SAMPMOBILE/Deps/Imgui"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Rapidjson",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Rapidjson-Debug-31a7e26b7a8e0b86131d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 5,
+					"source" : "Alyn_SAMPMOBILE/Deps/Rapidjson"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/RakNet",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.RakNet-Debug-0d23a6896d1566d814c9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 6,
+					"source" : "Alyn_SAMPMOBILE/Deps/RakNet"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Encoding",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Encoding-Debug-4e89f6ebc5e456f8eb90.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 7,
+					"source" : "Alyn_SAMPMOBILE/Deps/Encoding"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Opus",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Opus-Debug-4167c16c76523c34878f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.1"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 8,
+					"source" : "Alyn_SAMPMOBILE/Deps/Opus",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Obfuscator",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Obfuscator-Debug-27fd05b66c5ebce16f5c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 9,
+					"source" : "Alyn_SAMPMOBILE/Deps/Obfuscator"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/Bass",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.Bass-Debug-f01ebf1b5bd92654d7df.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 10,
+					"source" : "Alyn_SAMPMOBILE/Deps/Bass"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/Deps/opencv",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.Deps.opencv-Debug-2b43632a2d868525d16a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 11,
+					"source" : "Alyn_SAMPMOBILE/Deps/opencv"
+				},
+				{
+					"build" : "Alyn_SAMPMOBILE/GameSA",
+					"jsonFile" : "directory-Alyn_SAMPMOBILE.GameSA-Debug-773e67cf47766df7d1eb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 12,
+					"source" : "Alyn_SAMPMOBILE/GameSA"
+				},
+				{
+					"build" : "SocialClub",
+					"jsonFile" : "directory-SocialClub-Debug-0f184ff5456cfd49119d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 13,
+					"source" : "SocialClub",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						12,
+						13
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "Alyn_SAMPMOBILE",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "Memory",
+					"parentIndex" : 0
+				},
+				{
+					"childIndexes" : 
+					[
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					],
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "Deps",
+					"parentIndex" : 0
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "spdlog",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "imgui",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "rapidjson",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						7
+					],
+					"name" : "RakNet",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						8
+					],
+					"name" : "Encoding",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						9
+					],
+					"name" : "Opus",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						10
+					],
+					"name" : "obfuscator",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						11
+					],
+					"name" : "bass",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						12
+					],
+					"name" : "opencv",
+					"parentIndex" : 2
+				},
+				{
+					"directoryIndexes" : 
+					[
+						13
+					],
+					"name" : "GameSA",
+					"parentIndex" : 0
+				},
+				{
+					"directoryIndexes" : 
+					[
+						14
+					],
+					"name" : "SCAnd",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "Alyn_SAMPMOBILE::@7d4d96c98052ac8656f8",
+					"jsonFile" : "target-Alyn_SAMPMOBILE-Debug-8a5c9c6cb0ce6d259fcc.json",
+					"name" : "Alyn_SAMPMOBILE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "SAMPMobileCef::@7d4d96c98052ac8656f8",
+					"jsonFile" : "target-SAMPMobileCef-Debug-42df6fc89c9ff212f4c8.json",
+					"name" : "SAMPMobileCef",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "SCAnd::@ddc17eb70e02d35bbe64",
+					"jsonFile" : "target-SCAnd-Debug-36d5acf8ca638db90944.json",
+					"name" : "SCAnd",
+					"projectIndex" : 13
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "opus::@4623e6a8b333f877b3ea",
+					"jsonFile" : "target-opus-Debug-2325b8aa081d6679663d.json",
+					"name" : "opus",
+					"projectIndex" : 8
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "spdlog::@87933fc48dec495717aa",
+					"jsonFile" : "target-spdlog-Debug-b681049c2aff942ef0b4.json",
+					"name" : "spdlog",
+					"projectIndex" : 3
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/workspaces/bvr-app/app/.cxx/Debug/4h6j23g2/arm64-v8a",
+		"source" : "/workspaces/bvr-app/app/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

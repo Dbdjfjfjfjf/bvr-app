@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/fragment_support_page.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_support_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_scoreboard.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_scoreboard.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_keyboard.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_keyboard.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_wanted.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_wanted.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_rate_us.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_rate_us.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_editobject.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_editobject.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_scoreboard_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_scoreboard_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/fragment_information_page.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_information_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_preview_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_preview_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_loadingscreen.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_loadingscreen.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_serverpicker_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_serverpicker_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_splash.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_server_info.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_info.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/fragment_servers_page.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_servers_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_faq_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_faq_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_dialog.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_dialog.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_buttonpanel.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_buttonpanel.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_copyright.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_copyright.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_chat_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_chat_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_server_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_chat.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_chat.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_game_voice.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_game_voice.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_setting_version.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_setting_version.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_main.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/activity_update.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/activity_update.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_servers.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_servers.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/test.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/test.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_files_selection.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_files_selection.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_dialog_item.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_dialog_item.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/fragment_settings_page.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/fragment_settings_page.xml"
+    },
+    {
+        "merged": "ro.alynsampmobile.launcher.app-mergeDebugResources-60:/layout/layout_server_add.xml",
+        "source": "ro.alynsampmobile.launcher.app-main-63:/layout/layout_server_add.xml"
+    }
+]

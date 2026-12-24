@@ -1,0 +1,6 @@
+/home/codespace/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /workspaces/bvr-app/app/.cxx/Debug/4h6j23g2/arm64-v8a \
+  Alyn_SAMPMOBILE \
+  SAMPMobileCef \
+  SCAnd

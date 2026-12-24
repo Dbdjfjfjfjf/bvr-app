@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "ro.alynsampmobile.launcher.app-mergeDebugResources-59:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "/home/codespace/.gradle/caches/8.13-milestone-3/transforms/1783f3a89a6ccee54e5ef5d7a4dbc827/transformed/appcompat-1.7.0/res/values-watch-v21/values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

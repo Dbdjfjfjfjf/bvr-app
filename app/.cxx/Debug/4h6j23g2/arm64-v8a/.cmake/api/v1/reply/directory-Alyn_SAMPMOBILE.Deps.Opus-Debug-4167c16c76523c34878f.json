@@ -1,0 +1,116 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"Alyn_SAMPMOBILE/Deps/Opus/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 522,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 540,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 548,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 566,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"Alyn_SAMPMOBILE/Deps/Opus/libopus.a"
+			],
+			"targetId" : "opus::@4623e6a8b333f877b3ea",
+			"targetIndex" : 3,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include/opus",
+			"paths" : 
+			[
+				"Alyn_SAMPMOBILE/Deps/Opus/include/opus.h",
+				"Alyn_SAMPMOBILE/Deps/Opus/include/opus_defines.h",
+				"Alyn_SAMPMOBILE/Deps/Opus/include/opus_multistream.h",
+				"Alyn_SAMPMOBILE/Deps/Opus/include/opus_projection.h",
+				"Alyn_SAMPMOBILE/Deps/Opus/include/opus_types.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib/pkgconfig",
+			"paths" : 
+			[
+				"/workspaces/bvr-app/app/.cxx/Debug/4h6j23g2/arm64-v8a/Alyn_SAMPMOBILE/Deps/Opus/opus.pc"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/Opus",
+			"exportName" : "OpusTargets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "opus::@4623e6a8b333f877b3ea",
+					"index" : 3
+				}
+			],
+			"paths" : 
+			[
+				"Alyn_SAMPMOBILE/Deps/Opus/CMakeFiles/Export/lib/cmake/Opus/OpusTargets.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/Opus",
+			"paths" : 
+			[
+				"/workspaces/bvr-app/app/.cxx/Debug/4h6j23g2/arm64-v8a/Alyn_SAMPMOBILE/Deps/Opus/OpusConfig.cmake",
+				"/workspaces/bvr-app/app/.cxx/Debug/4h6j23g2/arm64-v8a/Alyn_SAMPMOBILE/Deps/Opus/OpusConfigVersion.cmake"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "Alyn_SAMPMOBILE/Deps/Opus",
+		"source" : "Alyn_SAMPMOBILE/Deps/Opus"
+	}
+}
